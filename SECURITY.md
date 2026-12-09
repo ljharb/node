@@ -676,6 +676,7 @@ includes a fix, documentation, an informational CVE or blog post.
 * [@RafaelGSS](https://github.com/RafaelGSS) - Rafael Gonzaga
 * [@vdeturckheim](https://github.com/vdeturckheim) - Vladimir de Turckheim
 * [@BethGriggs](https://github.com/BethGriggs) - Beth Griggs
+* [@LJHarb](https://github.com/LJHarb) - Jordan Harband
 
 ## Team with access to private security reports against Node.js
 
